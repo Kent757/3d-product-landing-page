@@ -18,3 +18,9 @@ View your app in AI Studio: https://ai.studio/apps/bundled/material-flask-websit
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Deploy to Vercel
+
+Import this GitHub repository in Vercel. The project is configured to build with
+`npm run build` and serve the generated `dist` directory. After the initial
+import, Vercel will deploy new commits pushed to `main` automatically.
